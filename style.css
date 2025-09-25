@@ -1,0 +1,6 @@
+body {font-family: "Monserrat", cursive; font-size: 16px; line-height: 1.5; background-color: darkred; color: rgb(255, 255, 255)}
+h1 {font-size: 86px; font-family: "Orbitron", sans-serif; font-style: bold;}
+h2 {font-size: 52px;}
+p {font-size: 28px;}
+a:hover {color: red}
+a {color: rgb(0, 191, 255)}
